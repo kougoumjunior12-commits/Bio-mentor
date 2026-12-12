@@ -1,0 +1,6 @@
+{
+  "name": "BioMentor Académie",
+  "description": "Plateforme académique de biologie universitaire (L1 à Doctorat) : cours magistraux, quiz notés, travaux dirigés avec export PDF, suivi de progression et recherche PubMed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
